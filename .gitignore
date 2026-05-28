@@ -1,0 +1,15 @@
+# Local secrets and runtime artefacts
+.env
+.env.*
+!.env.example
+
+# Node / OS
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

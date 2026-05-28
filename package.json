@@ -1,0 +1,30 @@
+{
+  "name": "smsvirtual-auto-order-cli",
+  "version": "1.0.0",
+  "description": "Production-ready terminal CLI for the SMS Virtual public API. Order virtual numbers, watch OTPs, and manage deposits without a database or Telegram bot.",
+  "main": "src/index.js",
+  "bin": {
+    "smsvirtual": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "balance": "node src/index.js balance",
+    "profile": "node src/index.js profile",
+    "active": "node src/index.js active"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "5.5.0",
+    "axios": "1.7.9",
+    "chalk": "4.1.2",
+    "commander": "12.1.0",
+    "dotenv": "16.4.7",
+    "ora": "5.4.1",
+    "qrcode-terminal": "0.12.0",
+    "uuid": "11.0.3"
+  },
+  "license": "MIT",
+  "private": true
+}
